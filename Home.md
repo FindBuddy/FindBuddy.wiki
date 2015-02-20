@@ -3,9 +3,9 @@ Welcome to the FindBuddy wiki!
 **User stories:**
 
 1 Drawer: (AD)
- *a. Map view
- *b. List view of friends
- *c. Settings
+ * a. Map view
+ * b. List view of friends
+ * c. Settings
 
 2 Click on friend in list view will take to the map view and highlight the friend location/marker.
 
