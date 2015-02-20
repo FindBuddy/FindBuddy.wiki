@@ -2,12 +2,12 @@ Welcome to the FindBuddy wiki!
 
 **User stories:**
 
-1. Drawer: (AD)
- a. Map view
- b. List view of friends
- c. Settings
+1 Drawer: (AD)
+ 1. Map view
+ 2. List view of friends
+ 3. Settings
 
-2. Click on friend in list view will take to the map view and highlight the friend location/marker.
+2 Click on friend in list view will take to the map view and highlight the friend location/marker.
 
 3. Default zoom level will show the friends (depending on user setting) on the map (default is city/radius)
 
