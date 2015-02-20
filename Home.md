@@ -1,6 +1,6 @@
 Welcome to the FindBuddy wiki!
 
-User stories:
+**User stories:**
 
 1. Drawer: (AD)
  a. Map view
@@ -21,7 +21,7 @@ User stories:
 
 
 
------ Parse -----------
+**----- Parse -----------**
 
 1. userid
 2. name
